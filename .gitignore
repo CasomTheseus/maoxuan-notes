@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Office 临时文件
+~$*
+*.tmp
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*~
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.trash/
+
+# 导出的文档
+*.docx
+*.pdf
+
+# 本地原图（HEIC，带定位信息），不入库
+图片/
