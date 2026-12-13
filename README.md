@@ -50,3 +50,11 @@ python3 -c "from PIL import Image,ImageOps; ImageOps.exif_transpose(Image.open('
 笔记里的原文摘抄归作者和出版社所有，只作学习用。手写笔记和照片采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) 授权，转载请注明来源。
 
 发现错字、漏页、理解错误等问题都欢迎提 issue。
+
+## 更新日志
+
+### 2026-12-13
+
+- 新增：[扫描件/17.jpg](扫描件/17.jpg)
+- 内容：续完《国共合作成立后的迫切任务》的总结与经验；开始《和英国记者贝特兰的谈话》，目前停在第一条摘抄。
+- 提交：[`c1b17b8`](https://github.com/CasomTheseus/maoxuan-notes/commit/c1b17b8)（添加第17页笔记扫描件）
