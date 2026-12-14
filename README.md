@@ -36,7 +36,7 @@
 
 Captured by iPhone 15 Pro Max(Currently).
 为啥不是苹果相机原图？
-因为会包含拍摄地点和拍摄时间等信息。处理方法是通过相机的特定设置拍 HEIC 原图，上传前通过下面这条命令转成 JPEG，长边缩到 1600 像素，每张大约 450 KB之后再上传。
+是因为会包含拍摄地点和拍摄时间等信息。处理方法是通过相机的特定设置拍 HEIC 原图，上传前通过下面这条命令转成 JPEG，长边缩到 1600 像素，每张大约 450 KB之后再上传。
 
 我用下面的命令转换和压缩：
 
@@ -56,5 +56,5 @@ python3 -c "from PIL import Image,ImageOps; ImageOps.exif_transpose(Image.open('
 ### 2026-12-13
 
 - 新增：[扫描件/17.jpg](扫描件/17.jpg)
-- 内容：续完《国共合作成立后的迫切任务》的总结与经验；开始《和英国记者贝特兰的谈话》，目前停在第一条摘抄。
+- 内容：续完《国共合作成立后的迫切任务》的总结与经验；开始《和英国记者贝特兰的谈话》。
 - 提交：[`c1b17b8`](https://github.com/CasomTheseus/maoxuan-notes/commit/c1b17b8)（添加第17页笔记扫描件）
