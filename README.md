@@ -59,3 +59,9 @@ python3 -c "from PIL import Image,ImageOps; ImageOps.exif_transpose(Image.open('
 - 新增：[扫描件/17.jpg](扫描件/17.jpg)
 - 内容：续完《国共合作成立后的迫切任务》的总结与经验；开始《和英国记者贝特兰的谈话》。
 - 提交：[`c1b17b8`](https://github.com/CasomTheseus/maoxuan-notes/commit/c1b17b8)（添加第17页笔记扫描件）
+
+### 2026-12-16
+
+- 新增：[扫描件/18.jpg](扫描件/18.jpg)
+- 内容：续完《和英国记者贝特兰的谈话》的摘抄、总结与经验；开始《上海太原失陷以后抗日战争的形势和任务》。
+- 提交：[`d45746d`](https://github.com/CasomTheseus/maoxuan-notes/commit/d45746d)（添加第18页笔记扫描件）
